@@ -1,0 +1,10 @@
+.venv/
+.git/
+vendor/f1tenth_gym/.git
+data/f1tenth_racetracks/.git
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+runs/
+*.pt
+*.ckpt

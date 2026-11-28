@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environment
+.venv/
+
+# Training artifacts
+runs/
+*.pt
+*.ckpt
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local notes
+docs/design_notes.md

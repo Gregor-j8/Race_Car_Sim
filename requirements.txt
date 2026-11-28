@@ -1,0 +1,2 @@
+-e vendor/f1tenth_gym
+-e .
